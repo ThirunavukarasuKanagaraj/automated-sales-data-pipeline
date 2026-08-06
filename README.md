@@ -8,7 +8,7 @@
 <!-- 2. TYPING HEADER -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+ThirunavukarasuKanagaraj+%F0%9F%91%8B;Cloud+Engineer+%7C+AWS+Certified+%E2%98%81%EF%B8%8F;AWS+Github+%7C+LLM+%2B+Cloud;Building+Secure+3-Tier+Architectures+on+AWS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+ThirunavukarasuKanagaraj+%F0%9F%91%8B;Cloud+Engineer+%7C+AWS+Certified+%E2%98%81%EF%B8%8F;AWS+Github+%7C+LLM+%2B+Cloud;" alt="Typing SVG" />
   </a>
 </div>
 
