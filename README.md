@@ -16,35 +16,33 @@
 
 <!-- 3. CODE-BLOCK ABOUT ME -->
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-class Developer:
-
-    def __init__(self):
-        self.name = "Thirunavukarasu Kanagaraj"
-        self.location = "Tamil Nadu, India"
-        self.degree = "B.E. Electronics & Communication Engineering"
-
-        self.stack = [
-            "AWS",
-            "Linux",
-            "Git",
-            "SQL",
-            "Next.js",
-            "AWS CLI"
-        ]
-
-        self.currentlyLearning = [
-            "AWS Solutions Architect",
-            "Docker",
-            "Kubernetes",
-            "Terraform",
-            "GitHub Actions"
-        ]
-
-        self.funFact = "I enjoy building cloud infrastructure from scratch."
-
-    def motto(self):
-        return "Learn • Build • Automate • Improve"
+```javascript 
+const thiru = {  
+    name: "Thirunavukarasu Kanagaraj",  
+    location: "Chennai, Tamil Nadu, India",  
+    degree: "B.E. Electronics & Communication Engineering",  
+    college: "Gnanamani College of Technology, 2025",  
+  
+    stack: {  
+        cloud: ["AWS EC2", "S3", "IAM", "VPC", "CloudWatch",  
+                "CloudFront", "Route53", "Lambda"],  
+        tools: ["Git", "Linux", "AWS CLI", "SQL"],  
+        frameworks: ["Next.js"],  
+        database: ["MariaDB"]  
+    },  
+  
+    currentlyLearning: ["Advanced AWS Networking", "DevOps",  
+                         "Embedded Systems + Cloud Integration"],  
+  
+    funFact: "I once configured an entire 3-tier AWS " +  
+              "architecture before finishing my morning chai ☕",  
+  
+    motto: function () {  
+        return "Design secure. Deploy scalable. Never skip the docs.";  
+    }  
+};  
+console.log(thiru.motto());  
+```
 <br clear="right"/>
 
 <!-- 4. TECH BADGES -->
