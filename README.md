@@ -42,9 +42,7 @@ const thiru = {
         return "Design secure. Deploy scalable. Never skip the docs.";
     }
 };
-
 console.log(thiru.motto());
-
 ```
 
 <br clear="right"/>
