@@ -15,7 +15,7 @@
 <br/>
 
 <!-- 3. CODE-BLOCK ABOUT ME -->
-<img align="right" width="380" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3FjY2E0Y2M2dXQ0a2M4aWk0d3V2d2w0Y2R4N3VhM3h5d2R0eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/coxQHKASG60HrHtvkt/giphy.gif">
+<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
 ```javascript
 const thiru = {
