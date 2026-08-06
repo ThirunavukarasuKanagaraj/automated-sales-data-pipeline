@@ -44,6 +44,7 @@ const thiru = {
 };
 
 console.log(thiru.motto());
+
 ```
 
 <br clear="right"/>
