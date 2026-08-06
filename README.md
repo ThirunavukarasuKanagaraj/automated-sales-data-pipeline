@@ -175,7 +175,7 @@ console.log(thiru.motto());
 <!-- CONTACT -->
 <div align="center">
 
-📫 **Reach me:** [thirunavukkarasukanagaraj@gmail.com](mailto:thirunavukkarasukanagaraj@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/thirukanagaraj) &nbsp;|&nbsp; [Blog](https://awsbloghub.me)
+📫 **Reach me:** [thirunavukkarasukanagaraj@gmail.com](mailto:thirunavukkarasukanagaraj@gmail.com) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/thirukanagaraj) &nbsp;|&nbsp; [Blog](https://awsbloghub.me) &nbsp;|&nbsp; [Profile](https://thirunavukarasukanagaraj.fyi)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ThirunavukarasuKanagaraj&color=70a5fd&style=flat-square&label=Profile+Views)
 
