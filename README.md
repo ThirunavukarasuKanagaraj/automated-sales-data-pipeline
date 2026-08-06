@@ -17,7 +17,7 @@
 <!-- 3. CODE-BLOCK ABOUT ME -->
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-javascript
+```javascript
 const thiru = {
     name: "Thirunavukarasu Kanagaraj",
     location: "Chennai, Tamil Nadu, India",
