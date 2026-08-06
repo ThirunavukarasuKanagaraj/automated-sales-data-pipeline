@@ -161,25 +161,15 @@ console.log(thiru.motto());
 
 </div>
 
-<!-- 13. EDUCATION -->
-## 🎓 Education
-
-<div align="center">
-
-| Degree | Institution | Year | Score |
-|---|---|---|---|
-| B.E. Electronics & Communication Engineering | Gnanamani College of Technology | 2025 | CGPA: 7.76 |
-| HSC (State Board) | Sri Vinayaga Matric Higher Secondary School | 2020 | 72% |
-| SSLC (State Board) | Sri Vinayaga Matric Higher Secondary School | 2018 | 88% |
-
-</div>
 
 ### 📡 Currently Learning
 
 ```text
+
 ☁️  Advanced AWS  → Networking, Well-Architected Framework, Cost Optimization
 ⚙️  DevOps        → CI/CD Pipelines, Infrastructure as Code
 🔌  Embedded Cloud → Connecting Embedded Systems with Cloud Services
+
 ```
 
 <!-- CONTACT -->
