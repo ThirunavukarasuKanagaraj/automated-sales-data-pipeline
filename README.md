@@ -17,7 +17,7 @@
 <!-- 3. CODE-BLOCK ABOUT ME -->
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-``` javascript
+```javascript
 
 const thiru = {  
     name: "Thirunavukarasu Kanagaraj",  
@@ -183,4 +183,3 @@ console.log(thiru.motto());
 
 <!-- FOOTER WAVE -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" />
-
