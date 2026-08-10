@@ -2,9 +2,6 @@
      GitHub Profile README — Thirunavukarasu Kanagaraj
      ============================================================ -->
 
-<!-- 1. HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Thirunavukarasu%20Kanagaraj&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Cloud%20Engineer%20%7C%20AWS%20%7C%20Building%20Secure%2C%20Scalable%20Infrastructure&descAlignY=62&descSize=16" />
-
 <!-- 2. TYPING HEADER -->
 <div align="center">
   <a href="https://git.io/typing-svg">
