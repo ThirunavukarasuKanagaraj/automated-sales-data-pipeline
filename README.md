@@ -17,34 +17,6 @@
 <!-- 3. CODE-BLOCK ABOUT ME -->
 <img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-```javascript
-
-const thiru = {  
-    name: "Thirunavukarasu Kanagaraj",  
-    location: "Chennai, Tamil Nadu, India",  
-    degree: "B.E. Electronics & Communication Engineering",  
-    college: "Gnanamani College of Technology, 2025",  
-  
-    stack: {  
-        cloud: ["AWS EC2", "S3", "IAM", "VPC", "CloudWatch",  
-                "CloudFront", "Route53", "Lambda"],  
-        tools: ["Git", "Linux", "AWS CLI", "SQL"],  
-        frameworks: ["Next.js"],  
-        database: ["MariaDB"]  
-    },  
-  
-    currentlyLearning: ["Advanced AWS Networking", "DevOps",  
-                         "Embedded Systems + Cloud Integration"],  
-  
-    funFact: "I once configured an entire 3-tier AWS " +  
-              "architecture before finishing my morning chai ☕",  
-  
-    motto: function () {  
-        return "Design secure. Deploy scalable. Never skip the docs.";  
-    }  
-};  
-console.log(thiru.motto());  
-```
 <br clear="right"/>
 
 <!-- 4. TECH BADGES -->
@@ -152,17 +124,6 @@ console.log(thiru.motto());
 | ☁️ | **AWS Certified Cloud Practitioner (CLF-C02)** | Amazon Web Services — Issued 2026 · Skills: AWS Cloud, EC2, S3, IAM, Billing, Cloud Concepts |
 
 </div>
-
-
-### 📡 Currently Learning
-
-```text
-
-☁️  Advanced AWS  → Networking, Well-Architected Framework, Cost Optimization
-⚙️  DevOps        → CI/CD Pipelines, Infrastructure as Code
-🔌  Embedded Cloud → Connecting Embedded Systems with Cloud Services
-
-```
 
 <!-- CONTACT -->
 <div align="center">
