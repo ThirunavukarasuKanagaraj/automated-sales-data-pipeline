@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Automated Sales Data Pipeline
 
 An end-to-end **ETL pipeline** that extracts sales records from **CSV files and a paginated REST API**, cleans and validates them with **Python + Pandas**, and **incrementally loads** them into **MySQL**. Analytical **SQL (CTEs + window functions)** then produces daily revenue and regional sales reports.
@@ -128,3 +129,6 @@ Schedule with cron/Airflow (`0 2 * * * python -m src.pipeline`), containerise th
 
 ## License
 MIT
+=======
+
+>>>>>>> 6572859f371af84ee0efa2053f514a2da4072021
