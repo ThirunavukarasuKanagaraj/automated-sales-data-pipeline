@@ -6,17 +6,7 @@ An end-to-end **ETL pipeline** that extracts sales records from **CSV files and 
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A[CSV exports<br/>data/raw/*.csv] --> E[Extract<br/>extract.py]
-    B[REST API<br/>paginated + retries] --> E
-    E --> T[Transform and Validate<br/>transform.py / validate.py]
-    T -->|clean rows| L[Load: idempotent upsert<br/>load.py]
-    T -->|bad rows + reason| R[reports/rejects_*.csv]
-    L --> M[(MySQL<br/>sales, etl_watermark, etl_run_log)]
-    M --> S[Analytical SQL<br/>sql/analytics/*.sql]
-    S --> O[reports/*.csv]
-```
+![Architecture diagram](docs/architecture.svg)
 
 ## Features
 
@@ -35,24 +25,35 @@ flowchart LR
 | Tests | `pytest` unit tests for transform rules and upsert idempotency; GitHub Actions CI |
 
 ## Tech stack
-Python 3.12 · Pandas · NumPy · SQLAlchemy (Core) · PyMySQL · Requests · MySQL 8 · SQL · pytest · Docker Compose
+Python 3.10+ · Pandas · NumPy · SQLAlchemy (Core) · PyMySQL · Requests · MySQL 8 · SQL · pytest · Docker Compose
 
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/automated-sales-data-pipeline.git
+git clone https://github.com/ThirunavukarasuKanagaraj/automated-sales-data-pipeline.git
 cd automated-sales-data-pipeline
 
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-cp .env.example .env                                   # edit if you use different DB credentials
-docker compose up -d                                   # starts MySQL 8 (wait ~20s for first start)
+cp .env.example .env               # Windows: copy .env.example .env
+docker compose up -d               # starts MySQL 8; wait ~20s for the first start
 
-python -m src.generate_data --rows 120000              # 1. create random raw data
-python -m src.mock_api &                               # 2. start the mock REST API (port 8000)
-python -m src.pipeline                                 # 3. run the ETL (full load on first run)
-python -m src.reports                                  # 4. run analytical SQL -> reports/*.csv
+python -m src.generate_data --rows 120000    # 1. create random raw data
+```
+
+Open a **second terminal** (activate the venv there too) and keep the mock REST API running:
+
+```bash
+python -m src.mock_api                       # 2. serves the API on http://127.0.0.1:8000
+```
+
+Back in the first terminal:
+
+```bash
+python -m src.pipeline                       # 3. run the ETL (full load on first run)
+python -m src.reports                        # 4. run analytical SQL -> reports/*.csv
 ```
 
 Demo the **incremental load**:
@@ -86,6 +87,8 @@ order_month  region   orders   revenue     rank_in_month  pct_of_month  mom_grow
 2024-01      North    1164     6359691.47  3              22.13         NaN
 ```
 
+> **Note:** `reports/rejects_<source>.csv` is overwritten on every run and holds the rejects of the *latest* run for that source.
+
 ## Project structure
 
 ```
@@ -105,7 +108,10 @@ automated-sales-data-pipeline/
 │   ├── schema.sql         # MySQL DDL (reference)
 │   └── analytics/         # daily revenue, regional sales, top products
 ├── tests/                 # pytest suite
-├── docs/HOW_IT_WORKS.md   # concepts + how to rebuild this yourself
+├── docs/
+│   ├── HOW_IT_WORKS.md    # concepts + how to rebuild this yourself
+│   ├── architecture.svg   # diagram shown above
+│   └── make_architecture_diagram.py
 ├── docker-compose.yml
 └── Makefile
 ```
@@ -128,6 +134,3 @@ Schedule with cron/Airflow (`0 2 * * * python -m src.pipeline`), containerise th
 
 ## License
 MIT
-=======
-
->>>>>>> 6572859f371af84ee0efa2053f514a2da4072021
